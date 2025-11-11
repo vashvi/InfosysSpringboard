@@ -1,0 +1,25 @@
+# Ignore target (build) directories
+target/
+
+# Ignore IDE-specific files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Spring Boot sensitive configuration
+src/main/resources/application.properties
+
+# Node modules in frontend (optional)
+frontend/node_modules/
